@@ -116,7 +116,33 @@ The following analyses were performed:
 - Product category transaction frequency
 
 ---
+## 📊 Data Visualizations
 
+### 1. Revenue by Product Category
+
+![Category Revenue](retail_visualizations/visualizations/category_revenue.png)
+
+### 2. Monthly Revenue Trends
+
+![Monthly Revenue](retail_visualizations/visualizations/monthly_revenue.png)
+
+### 3. Correlation Analysis
+
+![Correlation Heatmap](retail_visualizations/visualizations/correlation_heatmap.png)
+
+### 4. Customer Distribution by Age Group
+
+![Customer Age Groups](retail_visualizations/visualizations/customer_age_groups.png)
+
+### 5. Average Spending by Age Group
+
+![Average Spending](retail_visualizations/visualizations/average_spending.png)
+
+### 6. Revenue by Gender and Product Category
+
+![Gender Category Revenue](retail_visualizations/visualizations/gender_category_revenue.png)
+
+---
 ## 📊 Revenue Analysis
 
 | Product Category | Revenue | Revenue Share | Transactions |
@@ -187,6 +213,15 @@ The following analyses were performed:
 
 ```text
 retail-sales-analysis/
+│
+├── retail_visualizations/
+│   └── visualizations/
+│       ├── average_spending.png
+│       ├── category_revenue.png
+│       ├── correlation_heatmap.png
+│       ├── customer_age_groups.png
+│       ├── gender_category_revenue.png
+│       └── monthly_revenue.png
 │
 ├── retail_sales_analysis.ipynb
 ├── retail_sales_dataset.csv
